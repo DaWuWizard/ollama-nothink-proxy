@@ -25,7 +25,7 @@ This proxy sits between your tools and Ollama, automatically injecting `think: f
 ## Install
 
 ```bash
-git clone https://github.com/FreeWizardWu/ollama-nothink-proxy.git
+git clone https://github.com/DaWuWizard/ollama-nothink-proxy.git
 cd ollama-nothink-proxy
 npm install
 ```
